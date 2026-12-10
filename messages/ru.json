@@ -256,7 +256,7 @@
   "settings_update": "Обновить",
   "settings_toolPlaceholder": "Путь к исполняемому файлу или папке",
   "settings_cacheTitle": "Хранилище и кэш",
-  "settings_cacheRestartWarning": "Изменение пути к кэшу требует перезапуска приложения",
+  "settings_cacheRestartWarning": "Изменение пути кэшу приведёт к перезапуску приложения",
   "settings_storeManagedPath": "Windows управляет папкой данных приложения в версии из Microsoft Store. Вы можете переместить приложение на другой диск в Настройках.",
   "dialog_missingTool_title": "{tool} не найдено",
   "dialog_missingTool_desc": "Для использования этой функции вам необходимо настроить или установить {tool}.",

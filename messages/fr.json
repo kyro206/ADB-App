@@ -256,7 +256,7 @@
   "settings_update": "Mettre à jour",
   "settings_toolPlaceholder": "Chemin vers l'exécutable ou le dossier",
   "settings_cacheTitle": "Stockage et cache",
-  "settings_cacheRestartWarning": "La modification du chemin du cache nécessite le redémarrage de l'application",
+  "settings_cacheRestartWarning": "La modification du chemin du cache redémarrera l'application",
   "settings_storeManagedPath": "Windows gère le dossier de données de l'application dans la version Microsoft Store. Vous pouvez déplacer l'application vers un autre lecteur à partir des paramètres.",
   "dialog_missingTool_title": "{tool} introuvable",
   "dialog_missingTool_desc": "Pour utiliser cette fonctionnalité, vous devez configurer ou installer {tool}.",

@@ -256,7 +256,7 @@
   "settings_update": "Aktualisieren",
   "settings_toolPlaceholder": "Pfad zur ausführbaren Datei oder zum Ordner",
   "settings_cacheTitle": "Speicher und Cache",
-  "settings_cacheRestartWarning": "Das Ändern des Cache-Pfads erfordert einen Neustart der Anwendung",
+  "settings_cacheRestartWarning": "Das Ändern des Cache-Pfads startet die Anwendung neu",
   "settings_storeManagedPath": "Windows verwaltet den App-Datenordner in der Microsoft Store-Version. Sie können die App in den Einstellungen auf ein anderes Laufwerk verschieben.",
   "dialog_missingTool_title": "{tool} nicht gefunden",
   "dialog_missingTool_desc": "Um diese Funktion zu nutzen, müssen Sie {tool} konfigurieren oder installieren.",

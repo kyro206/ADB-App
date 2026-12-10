@@ -256,7 +256,7 @@
   "settings_update": "Atualizar",
   "settings_toolPlaceholder": "Caminho para o executável ou pasta",
   "settings_cacheTitle": "Armazenamento e Cache",
-  "settings_cacheRestartWarning": "A alteração do caminho do cache requer a reinicialização do aplicativo",
+  "settings_cacheRestartWarning": "A alteração do caminho do cache reiniciará o aplicativo",
   "settings_storeManagedPath": "O Windows gerencia a pasta de dados do aplicativo na versão da Microsoft Store. Você pode mover o aplicativo para outra unidade a partir das Configurações.",
   "dialog_missingTool_title": "{tool} não encontrado",
   "dialog_missingTool_desc": "Para usar este recurso, você precisa configurar ou instalar {tool}.",

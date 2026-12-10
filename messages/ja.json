@@ -256,7 +256,7 @@
   "settings_update": "アップデート",
   "settings_toolPlaceholder": "実行可能ファイルまたはフォルダーのパス",
   "settings_cacheTitle": "ストレージとキャッシュ",
-  "settings_cacheRestartWarning": "キャッシュパスを変更すると、アプリケーションの再起動が必要になります",
+  "settings_cacheRestartWarning": "キャッシュパスを変更すると、アプリケーションが再起動します",
   "settings_storeManagedPath": "WindowsはMicrosoft Store版のアプリデータフォルダーを管理します。設定から別のドライブにアプリを移動できます。",
   "dialog_missingTool_title": "{tool} が見つかりません",
   "dialog_missingTool_desc": "この機能を使用するには、{tool} を設定またはインストールする必要があります。",

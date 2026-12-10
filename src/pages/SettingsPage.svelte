@@ -18,7 +18,9 @@ import * as m from '../paraglide/messages';
   import Logo from '../components/Logo.svelte';
   import { languages, getLanguageName } from '../context/i18n.svelte';
   import type { WindowEffectInfo, WindowEffectMode } from '../context/windowEffects';
-  import { APACHE_LICENSE_2_0, MIT_LICENSE, ANDROID_LOGO_LICENSE } from '../utils/licenseTexts';
+  import { MIT_LICENSE, ANDROID_LOGO_LICENSE } from '../utils/licenseTexts';
+  import PROJECT_LICENSE from '../../LICENSE?raw';
+  import APACHE_LICENSE_2_0 from '../../tools/LICENSE-APACHE2?raw';
   import { materialTextFieldValue } from '../actions/materialTextFieldValue';
   let {
     theme,
@@ -62,6 +64,13 @@ import * as m from '../paraglide/messages';
 
   type LicenseGroup = { type: string; text: string; items: { name: string; url: string }[] };
   const LICENSE_GROUPS: LicenseGroup[] = [
+    {
+      type: 'GNU General Public License v3.0',
+      text: PROJECT_LICENSE,
+      items: [
+        { name: 'ADB App', url: 'https://github.com/kyro206/ADB-App/blob/main/LICENSE' }
+      ]
+    },
     {
       type: 'MIT License',
       text: MIT_LICENSE,
@@ -510,30 +519,30 @@ import * as m from '../paraglide/messages';
     </div>
   </section>
   <AppModal open={licensesOpen} onClose={() => licensesOpen = false} title={m.settings_aboutLicenses()} width="large">
-    <div style="display: flex; flex-direction: column; gap: 24px">
-      <div style="background: var(--md-sys-color-surface-container); padding: 16px; border-radius: 12px; overflow-y: auto; border: 1px solid var(--md-sys-color-outline-variant)">
-        {#each LICENSE_GROUPS as group, index}
-          <div style="margin-bottom: {index === LICENSE_GROUPS.length - 1 ? '0' : '32px'}">
-            <div style="border-bottom: 1px dashed var(--md-sys-color-outline-variant); padding-bottom: 8px; margin-bottom: 12px">
-              <h4 style="margin: 0 0 4px 0; font-size: 16px; color: var(--md-sys-color-on-surface)">
-                {group.type}
-              </h4>
-              <div style="font-size: 13px; color: var(--md-sys-color-on-surface-variant); display: flex; flex-wrap: wrap; gap: 4px; align-items: center">
-                <span>{m.settings_licenseUsedBy()}</span>
-                {#each group.items as item, itemIndex}
-                  <a href={item.url} onclick={(e) => { e.preventDefault(); openUrl(item.url); }} style="color: var(--md-sys-color-primary); text-decoration: none;">{item.name}</a>{itemIndex < group.items.length - 1 ? ',' : ''}
-                {/each}
-              </div>
+    <div class="licenses-list">
+      {#each LICENSE_GROUPS as group}
+        <section class="licenses-group">
+          <div class="licenses-group__heading">
+            <h4 class="licenses-group__title">{group.type}</h4>
+            <div class="licenses-group__usage">
+              <span>{m.settings_licenseUsedBy()}</span>
+              {#each group.items as item, itemIndex}
+                <a href={item.url} onclick={(e) => { e.preventDefault(); openUrl(item.url); }}>{item.name}</a>{itemIndex < group.items.length - 1 ? ',' : ''}
+              {/each}
             </div>
-            <details style="font-size: 12px; color: var(--md-sys-color-on-surface-variant)">
-              <summary style="cursor: pointer; outline: none; margin-bottom: 8px; user-select: none; font-weight: 500;">{m.settings_licenseViewText()}</summary>
-              <div style="font-family: monospace; white-space: pre-wrap; padding: 12px; background: var(--md-sys-color-surface-container-highest); border-radius: 8px;">
-                {group.text}
-              </div>
-            </details>
           </div>
-        {/each}
-      </div>
+          <details class="licenses-group__details">
+            <summary>
+              <md-ripple aria-hidden="true"></md-ripple>
+              <span>{m.settings_licenseViewText()}</span>
+              <MaterialIcon name="expand_more" class="licenses-group__chevron" size={20} />
+            </summary>
+            <div class="licenses-group__text">
+              {group.text}
+            </div>
+          </details>
+        </section>
+      {/each}
     </div>
   </AppModal>
 </div>
@@ -685,6 +694,116 @@ md-outlined-select {
 }
 
 /* --- AJUSTES ESPECÍFICOS --- */
+.licenses-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.licenses-group {
+  min-width: 0;
+  padding: 8px 0 16px;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.licenses-group:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.licenses-group__heading {
+  padding-bottom: 12px;
+}
+
+.licenses-group__title {
+  margin: 0 0 4px;
+  color: var(--on-surface);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.licenses-group__usage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  color: var(--on-surface-variant);
+  font-size: 13px;
+}
+
+.licenses-group__usage a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.licenses-group__usage a:hover {
+  text-decoration: underline;
+}
+
+.licenses-group__details {
+  color: var(--on-surface);
+  font-size: 14px;
+}
+
+.licenses-group__details summary {
+  position: relative;
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  overflow: hidden;
+  padding: 0 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  user-select: none;
+  isolation: isolate;
+}
+
+.licenses-group__details summary::-webkit-details-marker {
+  display: none;
+}
+
+.licenses-group__details summary::marker {
+  content: '';
+}
+
+.licenses-group__details summary > md-ripple {
+  --md-ripple-hover-color: var(--on-surface);
+  --md-ripple-pressed-color: var(--primary);
+  --md-ripple-hover-opacity: 0.08;
+  --md-ripple-pressed-opacity: 0.12;
+}
+
+.licenses-group__details summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.licenses-group__chevron {
+  flex: 0 0 auto;
+  color: var(--on-surface-variant);
+  transition: transform 160ms ease;
+}
+
+.licenses-group__details[open] .licenses-group__chevron {
+  transform: rotate(180deg);
+}
+
+.licenses-group__text {
+  margin-top: 4px;
+  padding: 16px;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--outline-variant);
+  border-radius: 12px;
+  background: var(--surface-container-highest);
+  color: var(--on-surface-variant);
+  font-family: monospace;
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
 .settings-switch-row {
   display: flex;
   align-items: center;

@@ -256,7 +256,7 @@
   "settings_update": "अपडेट करें",
   "settings_toolPlaceholder": "निष्पादन योग्य या फ़ोल्डर का पथ",
   "settings_cacheTitle": "स्टोरेज और कैश",
-  "settings_cacheRestartWarning": "कैश पथ बदलने के लिए एप्लिकेशन को पुनरारंभ करने की आवश्यकता है",
+  "settings_cacheRestartWarning": "कैश पथ बदलने पर एप्लिकेशन पुनरारंभ होगा",
   "settings_storeManagedPath": "Windows, Microsoft Store संस्करण में ऐप डेटा फ़ोल्डर का प्रबंधन करता है। आप ऐप को सेटिंग्स से किसी अन्य ड्राइव में ले जा सकते हैं।",
   "dialog_missingTool_title": "{tool} नहीं मिला",
   "dialog_missingTool_desc": "इस सुविधा का उपयोग करने के लिए, आपको {tool} कॉन्फ़िगर या इंस्टॉल करना होगा।",

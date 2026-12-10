@@ -256,7 +256,7 @@
   "settings_update": "更新",
   "settings_toolPlaceholder": "可执行文件或文件夹路径",
   "settings_cacheTitle": "存储和缓存",
-  "settings_cacheRestartWarning": "更改缓存路径需要重启应用程序",
+  "settings_cacheRestartWarning": "更改缓存路径将重新启动应用程序",
   "settings_storeManagedPath": "Windows在Microsoft Store版本中管理应用数据文件夹。您可以从系统设置中将应用移动到其他驱动器。",
   "dialog_missingTool_title": "未找到 {tool}",
   "dialog_missingTool_desc": "要使用此功能，您需要配置或安装 {tool}。",
