@@ -12,6 +12,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Added file icon detection for new video formats: 3GP and M4V.
 - Linux ARM64 support.
 
+### Fixed
+- On some older versions of macOS, the application doesn't respond.
+
 ## [2.5.0] - 2026-10-08
 
 ### Changed

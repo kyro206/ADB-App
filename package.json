@@ -13,29 +13,29 @@
     "tauri:windows:build": "bun run scripts/store-build.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/google-sans-flex": "^5.3.2",
-    "@fontsource/material-symbols-rounded": "^5.3.9",
+    "@fontsource-variable/google-sans-flex": "^5.3.5",
+    "@fontsource/material-symbols-rounded": "^5.3.12",
     "@material/web": "^2.5.0",
-    "@tauri-apps/api": "^2.12.4",
-    "@tauri-apps/plugin-dialog": "^2.8.3",
-    "@tauri-apps/plugin-fs": "^2.7.1",
-    "@tauri-apps/plugin-opener": "^2.7.2",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "@tauri-apps/plugin-fs": "^2.8.0",
+    "@tauri-apps/plugin-opener": "^2.7.3",
     "@tauri-apps/plugin-process": "^2.4.0",
-    "@tauri-apps/plugin-updater": "^2.14.0",
+    "@tauri-apps/plugin-updater": "^2.14.1",
     "@tauri-apps/plugin-window-state": "2.5.0",
     "qrcode": "^1.5.4"
   },
   "devDependencies": {
     "@choochmeque/tauri-windows-bundle": "0.2.0",
-    "@inlang/paraglide-js": "^2.29.1",
-    "@inlang/plugin-message-format": "^4.5.5",
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
-    "@tauri-apps/cli": "^2.12.4",
-    "@types/node": "^25.9.9",
+    "@inlang/paraglide-js": "3.5.1",
+    "@inlang/plugin-message-format": "^4.6.4",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/node": "^25.9.12",
     "@types/qrcode": "^1.5.6",
-    "svelte": "^5.57.2",
-    "svelte-check": "^4.7.7",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.2"
   }
 }
