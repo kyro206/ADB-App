@@ -13,7 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Linux ARM64 support.
 
 ### Fixed
-- On some older versions of macOS, the application doesn't respond.
+- Corrected the listed macOS requirement: ADB App already required macOS 13 Ventura or later.
 
 ## [2.5.0] - 2026-10-08
 

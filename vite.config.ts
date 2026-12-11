@@ -44,7 +44,7 @@ export default defineConfig(async ({ mode }) => ({
     },
   },
   build: {
-    target: 'es2020',
+    target: 'es2022',
     chunkSizeWarningLimit: 2500,
     rolldownOptions: {
       output: {

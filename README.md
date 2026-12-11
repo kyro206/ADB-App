@@ -43,7 +43,7 @@ Our goal is to provide a powerful, lightweight, and straightforward tool to mana
 ## System Requirements
 
 - **Windows:** Windows 10 or later.
-- **macOS:** macOS 10.15 Catalina or later.
+- **macOS:** macOS 13 Ventura or later.
 - **Android Device:** Must have **USB Debugging** enabled in the Developer Options.
 
 ## Installation
