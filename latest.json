@@ -1,27 +1,31 @@
 {
-  "version": "2.5.0",
+  "version": "2.6.0",
   "notes": "New update available.",
-  "pub_date": "2026-10-07T23:16:18.000Z",
+  "pub_date": "2026-12-11T12:29:47.000Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeU9sWGRTYzNwMFFCL2NmVzdZRVpTTTg5R2hlaitka2dKaTlPOG5PN3B5QXI3NnhVUE5TdjlKWDJKTkQyZ2djV0t5dkpKMnRmSlN4TnQrL2F2bzRKUG1Zc2c2K1FmTmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDE1NDM3CWZpbGU6QURCIEFwcF8yLjUuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuNS4wClEvUEFPdUg2K3VKdUs1VDlSZTRUSFloY05KcmI4eTVqTDhMTk5JYVpCSXpCbVpDeE9HUW9HRWZRTTQ4dTFyNzVGTThZWnh5UlcxOWlGenZqcjU2U0F3PT0K",
-      "url": "https://github.com/kyro206/ADB-App/releases/download/v2.5.0/ADB-App-2.5.0-linux-x64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeU9sWGRTYzNwMFVieDNxOW95MERWeWxPVHdCVnFObW9mQlBpaXh1Z1ViOXRmWGtZMUh0azdLSGxxTElsWVJNVHl4cGxXSnMySmExZFBReWZScmI3UW9rS0pQcXlCL2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyNTI0CWZpbGU6QURCIEFwcF8yLjYuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuNi4wCndxQ1N6YlcrNTJCMng5WHBNS0FIc0IrTDM2SDh5SUlndnE2aGFsV3hRaTJGM09jcUNOZUV3UkZST3NSSUxHN1hGaGhZY0tRU2RocG5MaU9jNitJOEFnPT0K",
+      "url": "https://github.com/kyro206/ADB-App/releases/download/v2.6.0/ADB-App-2.6.0-linux-x64.AppImage"
+    },
+    "linux-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeU9sWGRTYzNwMFN3aUxUMUdpTVpkQU9mU0xDT3BrMTFpRDhqS3AxSW4zSlROVXRiTDIxcEJ5OU4ydTdiV2NndG0zVWZCc09ia0lmRkhzRkhvdHVQbUp5YVJ5R3Ixc0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyNDk1CWZpbGU6QURCIEFwcF8yLjYuMF9hYXJjaDY0LkFwcEltYWdlCXZlcnNpb246Mi42LjAKQTFkQWhXMitHTzNUcGI2SVEwd2pQVWl1T3Q1Uk9MU3h6VTZEOC9XUS80U2J4Skk1TXZLUzF3bHlzMFEwYW8rUFgrdlVqMVJmOVYvcGtRdmROalpXQlE9PQo=",
+      "url": "https://github.com/kyro206/ADB-App/releases/download/v2.6.0/ADB-App-2.6.0-linux-arm64.AppImage"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeU9sWGRTYzNwMGVHVi9kcmo4bmVrMUk2V3JuRDBPZ3hmRXZKVlA4aUsrT0txcjlzYWhuME9uYjA0NnhZemhwTmxwS2tMbWt0MVpsQ2hJMFJSRi9iVVNlMzB4Si9sN0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDE1NTc4CWZpbGU6QURCIEFwcC5hcHAudGFyLmd6CXZlcnNpb246Mi41LjAKT0FxcnZVWXpjVnZQL0RQVTFyeFkwYzVJSWd0T3RCd1lHbHMxckVTVEIwSEZZNHMyRXI5Sy9iL3B2aENLeFBuaE9ENm1Nb3NrS2xpamhFQ0tyZFZBREE9PQo=",
-      "url": "https://github.com/kyro206/ADB-App/releases/download/v2.5.0/ADB-App-2.5.0-macos-x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeU9sWGRTYzNwMGFrcmUyOTBESlhZVGtxQ1krdnVrVzcrQjM5Qk1kYXRBdkVYR2E1d1lhaldjUjQ5Skx6VFlqN3dGK2RYMVV2SEtpT3FiTmtLZ052RTA5ZWdlV3NMUlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyOTM3CWZpbGU6QURCIEFwcC5hcHAudGFyLmd6CXZlcnNpb246Mi42LjAKRk11alFQTXVxazQ0Z21MTTZDSmVaWG5hVXJ4Ty9wUUo2WWV3UDc0R3dEU1dXS1V5ODYyYVpudHFTQlExbXg0TjJlUTRpcUQ4VGd6VnNneEpXaTdyQlE9PQo=",
+      "url": "https://github.com/kyro206/ADB-App/releases/download/v2.6.0/ADB-App-2.6.0-macos-x64.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeU9sWGRTYzNwMGRqbkdQcTUvSDJ2Ryt5ZkFoSXlqTHAyQmgvSDE0TlRiY29jV0t6cC96a3BseUtaTDkzcEZUaEZxRXZ5dEpQT1EwUmw2VUxFL05nMlRHWVBiVzU3L3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDE1MzI1CWZpbGU6QURCIEFwcC5hcHAudGFyLmd6CXZlcnNpb246Mi41LjAKU2pOYXc3dFVwb0c3cUVldk90ZW9pK1JQLzNaRXRsZzBhK2xXYndINExDNTE2Z2VxRTRkYmhOaGFTZ2NBOVJMaTRYTlkzWWlNODlSL1ozeW9nZ3o0Q2c9PQo=",
-      "url": "https://github.com/kyro206/ADB-App/releases/download/v2.5.0/ADB-App-2.5.0-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeU9sWGRTYzNwMFgwY2c2YVdIUkp5UjFzTEJNaG5jRno3Zngva0dKaFVFWVNUb2Y4cnA2RDBRZFhoTUZYem1DWVlCMTArcnpmMHFldVNyWkNkQm54b1NHaitVS3BTbVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyNDUyCWZpbGU6QURCIEFwcC5hcHAudGFyLmd6CXZlcnNpb246Mi42LjAKbEM3RVh0UVdQM0dMZzZLWGpUc0x2Rm9ZS29mQXAvaFVOK3k2OFRIUG5udXhFRDBlZk5Eb3lpbHQ2NVB4U1Z0c2lmRmZmTEF3T3cralptYk82dDlWRFE9PQo=",
+      "url": "https://github.com/kyro206/ADB-App/releases/download/v2.6.0/ADB-App-2.6.0-macos-arm64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeU9sWGRTYzNwMGVIYS9NLzJEOHE2dVhzYVlsWjBaaElCSzhFbGhyNmplcWE0dTdKUDAvbzE0K2N6YWRhaW5FL2w1ZG55WWJkTDN5V3MxSmdBNDljRk4zSUNpWGNEa0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDE1MzAzCWZpbGU6QURCIEFwcF8yLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi41LjAKMnRzdXV5N1I2YUhYckduWEhBQVd4SkR2ZFk0VVpOUlkwVHFDTVMzeUJpQ2JHckFiM2hrNjR1cElTaUZTT0ZOc081bG95cmp1cVY2ZDlZL1huSjAvQ1E9PQo=",
-      "url": "https://github.com/kyro206/ADB-App/releases/download/v2.5.0/ADB-App-2.5.0-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeU9sWGRTYzNwMGN2b0c5VloyQ3g1aFRqamExR1lhbVFpR1ZtUlBBVlhUSzdEbnpFaG1IVnBDVzdtTWw2ODdXdC9nb0drSElDdGViM2MvUUdJWTNuSXJhS0Q2elczYmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyNjY0CWZpbGU6QURCIEFwcF8yLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi42LjAKR3BEN3g3djE4NTkwTnVvdm40dk8vV1JyYm5VdS9ralpZNmE3S0Z4ZnlQZS8zNjUybGF4UVlKWUtsakVLR01CM3hMWTRQaWREL2thTitjMngwem1XQ3c9PQo=",
+      "url": "https://github.com/kyro206/ADB-App/releases/download/v2.6.0/ADB-App-2.6.0-windows-x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeU9sWGRTYzNwMFFsSEQ3Zi9VNmRiU3JraVk4VzJmaTcwcnV3a2ZqN3IzeXdQUXdKTWt1SHpUb1l3N1FNdzBqN24rcnk4M0RjTk9Rc3l5eW5vb3pOZTlwK1NnNWw2VXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDE1NDIxCWZpbGU6QURCIEFwcF8yLjUuMF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjoyLjUuMAp3aTRqOHlaM0pUSldrUnkySFF6WmtvbHlWd0RzRVMwVC81RU1uZHZkL2FzSk55Nnp0blRIODFDTVpNTDFZc05FZS9vQ1g5dXQ1dkF6YmFnbkU3ekVEQT09Cg==",
-      "url": "https://github.com/kyro206/ADB-App/releases/download/v2.5.0/ADB-App-2.5.0-windows-arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeU9sWGRTYzNwMForbm1DUmVlRWlGWkxNTjh0QVFRWTE5dk1LUEYvWUkydFo3Zk54VlVad3FpRVZHQ2lFVWZBUmFWTnl3Wlh0SFgvNGx5SGQ1QzBPL0FicWN6bks1K1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyNzMxCWZpbGU6QURCIEFwcF8yLjYuMF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjoyLjYuMAoxSkM3VTFrWTNIaW85TDBqYlExbngvZjJIQkZjM3Y3VnVuYVBocmdRWExETzRPNnI4MVBFV013MlF1TjcvQ3ZsOCtlUzhjdW5jNlRCdjJBNjNHSGdDZz09Cg==",
+      "url": "https://github.com/kyro206/ADB-App/releases/download/v2.6.0/ADB-App-2.6.0-windows-arm64-setup.exe"
     }
   }
 }
