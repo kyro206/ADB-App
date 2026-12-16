@@ -45,6 +45,20 @@
   let carrierName = $state("");
   let actionError = $state<string | null>(null);
   let shizukuError = $state<string | null>(null);
+  let closingBackgroundApps = $state(false);
+  let backgroundAppsStatus = $state<"idle" | "success" | "error">("idle");
+  let backgroundAppsError = $state<string | null>(null);
+  let backgroundAppsSerial = $state("");
+  let backgroundAppsToastTimer: ReturnType<typeof setTimeout> | null = null;
+
+  function showBackgroundAppsToast(status: "success" | "error") {
+    if (backgroundAppsToastTimer) clearTimeout(backgroundAppsToastTimer);
+    backgroundAppsStatus = status;
+    backgroundAppsToastTimer = setTimeout(() => {
+      backgroundAppsStatus = "idle";
+      backgroundAppsToastTimer = null;
+    }, 4000);
+  }
 
   let dd = $derived(devicesState.deviceDetails);
   let selectedDevice = $derived(devicesState.selectedDevice);
@@ -356,6 +370,36 @@
     }
   }
 
+  async function closeBackgroundApps() {
+    if (!selectedDevice || selectedState !== "device" || closingBackgroundApps) return;
+    const serial = selectedDevice.serial;
+    closingBackgroundApps = true;
+    backgroundAppsSerial = serial;
+    if (backgroundAppsToastTimer) {
+      clearTimeout(backgroundAppsToastTimer);
+      backgroundAppsToastTimer = null;
+    }
+    backgroundAppsStatus = "idle";
+    backgroundAppsError = null;
+    try {
+      await invoke<string>("run_device_action", {
+        serial,
+        args: ["shell", "am", "kill-all"],
+      });
+      if (selectedSerial === serial && selectedState === "device") {
+        await devicesState.refreshDeviceRuntimeStateSilent();
+        showBackgroundAppsToast("success");
+      }
+    } catch (error) {
+      if (selectedSerial === serial) {
+        backgroundAppsError = String(error);
+        showBackgroundAppsToast("error");
+      }
+    } finally {
+      closingBackgroundApps = false;
+    }
+  }
+
   async function startShizuku() {
     if (
       !selectedDevice ||
@@ -461,6 +505,7 @@
   ]);
 
   onDestroy(() => {
+    if (backgroundAppsToastTimer) clearTimeout(backgroundAppsToastTimer);
     devicesState.screenshot = null;
     autoSavedScreenshotPath = null;
   });
@@ -562,11 +607,32 @@
               ? formatMemory(dd.total_ram_mb)
               : "-"}</small
           >
-          <md-linear-progress
-            value={dd?.total_ram_mb
-              ? Math.max(0, Math.min(1, dd.used_ram_mb / dd.total_ram_mb))
+          <div
+            class="home-ram-track"
+            role="progressbar"
+            aria-label={m.home_ram_inUse()}
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow={dd?.total_ram_mb
+              ? Math.round(Math.max(0, Math.min(1, dd.used_ram_mb / dd.total_ram_mb)) * 100)
               : 0}
-          ></md-linear-progress>
+          >
+            <span
+              class="home-ram-fill"
+              style:width={`${dd?.total_ram_mb
+                ? Math.max(0, Math.min(1, dd.used_ram_mb / dd.total_ram_mb)) * 100
+                : 0}%`}
+            ></span>
+          </div>
+          <md-text-button
+            class="home-ram-action"
+            disabled={selectedState !== "device" || closingBackgroundApps ? true : undefined}
+            onclick={closeBackgroundApps}
+          >
+            {closingBackgroundApps && backgroundAppsSerial === selectedSerial
+              ? m.home_closeBackgroundApps_running()
+              : m.home_closeBackgroundApps()}
+          </md-text-button>
         </div>
       </section>
 
@@ -984,6 +1050,18 @@
     </div>
   </section>
 
+  {#if backgroundAppsSerial === selectedSerial && backgroundAppsStatus !== "idle"}
+    <div
+      class="home-ram-toast"
+      class:home-ram-toast-error={backgroundAppsStatus === "error"}
+      role={backgroundAppsStatus === "error" ? "alert" : "status"}
+    >
+      <MaterialIcon name={backgroundAppsStatus === "error" ? "error" : "check_circle"} size={20} />
+      <span>{backgroundAppsStatus === "error"
+          ? backgroundAppsError
+          : m.home_closeBackgroundApps_done()}</span>
+    </div>
+  {/if}
   <PowerDialog
     open={powerOpen}
     busy={powerBusy}
@@ -1089,6 +1167,55 @@
     }
     .home-metric md-linear-progress {
       margin-top: 5px;
+    }
+    .home-ram-action {
+      align-self: flex-start;
+      margin-left: -12px;
+      margin-top: 4px;
+    }
+    .home-metric .home-ram-track {
+      display: block;
+      height: 4px;
+      margin-top: 5px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: var(--surface-container-high);
+    }
+    .home-ram-fill {
+      display: block;
+      height: 100%;
+      background: var(--primary);
+      transition: width 700ms ease;
+    }
+    .home-ram-toast {
+      position: fixed;
+      z-index: 1000;
+      bottom: 28px;
+      left: 50%;
+      display: flex;
+      max-width: min(420px, calc(100vw - 32px));
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      color: var(--on-surface, #f4f4f5);
+      background: var(--surface-container-high, #24262b);
+      border: 1px solid var(--outline-variant, #555b66);
+      box-shadow: 0 8px 24px #0006;
+      transform: translateX(-50%);
+      animation: home-ram-toast-enter 180ms ease-out;
+    }
+    .home-ram-toast-error {
+      color: var(--md-sys-color-on-error-container, #ffdad6);
+      background: var(--md-sys-color-error-container, #5c1d1b);
+    }
+    @keyframes home-ram-toast-enter {
+      from { opacity: 0; transform: translate(-50%, 8px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .home-ram-fill { transition: none; }
+      .home-ram-toast { animation: none; }
     }
     .home-preview header {
       display: flex;

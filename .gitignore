@@ -52,3 +52,4 @@ src-tauri/store_tools
 # DB Files
 src/assets/debloat-data.json
 src/assets/device-db.json
+config.bat
